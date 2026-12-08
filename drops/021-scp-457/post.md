@@ -13,7 +13,7 @@ Which life should we contain next? Comment an SCP number 👇
 
 Based on the SCP Foundation (scpwiki.com) · CC BY-SA 3.0 · https://scpwiki.com/scp-457
 
-#scary #pixelart #scp #scpfoundation #scp457
+#scary #3danimation #scp #scpfoundation #scp457
 
 ## First comment
 
@@ -23,4 +23,4 @@ Which SCP should we contain next? Drop a number 👇
 
 **Title:** You are SCP-457, the Burning Man. #shorts
 
-**Tags:** scp, scp foundation, scp animation, scp lore, scp explained, horror, horror shorts, creepy, scary, pixel art, pixel art animation, animation, analog horror, contain you, scp 457, scp-457, burning man
+**Tags:** scp, scp foundation, scp animation, scp lore, scp explained, horror, horror shorts, creepy, scary, 3d animation, blender, animation, analog horror, contain you, scp 457, scp-457, burning man
