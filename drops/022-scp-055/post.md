@@ -23,4 +23,4 @@ Which SCP should we contain next? Drop a number 👇
 
 **Title:** You are SCP-055. You'll forget this video. #shorts
 
-**Tags:** scp, scp foundation, scp animation, scp lore, scp explained, horror, horror shorts, creepy, scary, pixel art, pixel art animation, animation, analog horror, contain you, scp 055, scp-055, anti meme, antimeme
+**Tags:** scp, scp foundation, scp animation, scp lore, scp explained, horror, horror shorts, creepy, scary, 3d animation, blender, animation, analog horror, contain you, scp 055, scp-055, anti meme, antimeme
